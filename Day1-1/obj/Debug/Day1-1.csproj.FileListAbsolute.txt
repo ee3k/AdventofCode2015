@@ -1,0 +1,7 @@
+C:\Users\I319132\RiderProjects\AdventofCode2015\Day1-1\obj\Debug\Day1-1.csproj.AssemblyReference.cache
+C:\Users\I319132\RiderProjects\AdventofCode2015\Day1-1\obj\Debug\Day1-1.csproj.SuggestedBindingRedirects.cache
+C:\Users\I319132\RiderProjects\AdventofCode2015\Day1-1\obj\Debug\Day1-1.csproj.CoreCompileInputs.cache
+C:\Users\I319132\RiderProjects\AdventofCode2015\Day1-1\bin\Debug\Day1_1.exe
+C:\Users\I319132\RiderProjects\AdventofCode2015\Day1-1\bin\Debug\Day1_1.pdb
+C:\Users\I319132\RiderProjects\AdventofCode2015\Day1-1\obj\Debug\Day1_1.exe
+C:\Users\I319132\RiderProjects\AdventofCode2015\Day1-1\obj\Debug\Day1_1.pdb
